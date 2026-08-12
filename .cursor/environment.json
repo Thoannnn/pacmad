@@ -1,0 +1,17 @@
+{
+  "name": "Pacmad",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "node server.js",
+      "description": "Express server for the Pacmad 3D game. Serves the game and the /api/scores endpoints at http://localhost:3000 (high scores fall back to a local file when no Blob/Redis secrets are set)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
